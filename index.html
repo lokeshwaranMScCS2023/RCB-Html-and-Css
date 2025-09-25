@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RCB</title>
+    <link rel="icon"  href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSEhIVFRUWFxgVFhUXFxUXFRgVFhcXFhcXFRcYHSggGBslHRcXITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OGhAQGi0lHyAwKy01LS0tLS0vLy4tLS0tLi0uLS0tLS0tMS0tLS0tLSstLS0tLS8tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAbAAABBQEBAAAAAAAAAAAAAAACAAEDBAUGB//EAEEQAAIBAgMEBwMJCAICAwAAAAECAAMRBBIhBTFBUQYTImFxgZEyofAUI0JSU5Kx0dIkM2JygsHh8RWiB8I0Q7P/xAAaAQADAQEBAQAAAAAAAAAAAAABAgMABAUG/8QAMREAAgEDAQUFCAIDAAAAAAAAAAECAxEhMQQSQVFxImGRsdETIzJSgZKh8MHhBRQk/9oADAMBAAIRAxEAPwDz3ZWBNU1LPTTJTaoesbKLLbRRY5n10E0aGyQy4YiqM+IcLlt2l+dakG36i6nSw3i19ZilR5et5cQX89/IHwnKz6inF6XLlPZzdS9Y2UI6oaf/ANmtg5yk/RLUxb+PhaaNPYF2xCCqD1CZjZTlbslram43WvzO6YyqOAtx7zzFjDyjdbdw7jpFudKhLg/x0/s1RsViKFmuaysQAp0KItSwN+1fNl4agjWRrsw9Qa5NrPlK5eIKXGa/tdr2bblJlAL/AJ/teShfC8BaMJc/x+9AbfHjDAhBY5inSkCsHE0synnvHlJrQhpNcZxTVmZOAezW56flNS0ysQmVyBw1H4ia1JswB4WhlzOfZXa8HwB3wrR7RiYp1jWgWhx7azGIzpIKm6WXlZ9TaFEp6AoIREO0YzASsiEjw+N8Fh4j8hJj8f3g2+PCERogZeNu/T8pGw/K458biWSPgflIHH5XHPjcRkQqRISv5XHLjeQsP9cCOFpZt8bwRIyO7vI3kcrRjmnErsvu9QZG4+OYlpl79eB587iQVB6fhGRz1I2K+nIxSbXmI0Jz7pbqDj8ASSgdLf58DFa4P9ufKBT3/jw0kz00rSuWlPf8cQIanh8awQP8d0kURTqiiQCOGMdY1opZIINHvAhCYdBAmHAhXgGRT2imgbyMLZ1TQry/vLFZcwI5wNkbJxFTt06TOozAkW+iLnS976ctdwjXW6clS1OqpcGTgydsK+UMVIHOx9TyG/Xum1Q2HT+Smq7ZXXU6k7swyMLWXtWFze2ol/GqOrZyV6rLdd245snkSwt35pJzEqbclJKCvmz/AKOTgMZt7S2QqIhpkux5XzMCSRZLch5zIxmDqUv3ildSN4/sYyaZ00top1F2X+oqs0iXnHqHSJRGKPLCWORBvrCvAGwBEa0MwIRWgSPj/EiYXPuv+NxJm+PHwkREKJTRE44e7u7oB/148AQJI3u/CDa3xa/fGOZxyRN/vh4kSBx8cxJyP8HfpImX/F+fKMjmqRIcvefURQ7jl/1jxiG6i2B8d8a0kAiZfdJ3PQ3SRf8AfjJaYkVOWEEBeIQWM0KFlilkRwwIIE1dgbIOKdkByhUJLbwGOiA+J9wMDdjTnGEXKWiMyIQ6lMqSrCxBII5EGxHujATFEFRw7vfIjNbflVmt42Gkm2TtNsFXLFG7QBK+ywINwRcd7C3EMZLsXGmjXp1AbAMA3ehNmB8vwE7Dae1sOzPhdoU7WJyVbGxU+y6kaq1iNRpcHwit8LHBtkpPsON1rjXvxxLNA0BT6wGkvWN1hOdgNRYXVSTuJ7IIGplRcfSLf/KwxJ0PzNUXHK/W3lvYXR6nSNgOsULmR2F7ljy4eAsOMn20MVTXNSC1FHtIqqGH8q2Ob1v3GRvk8WMk57qz3uy87/wU8d1NNBXtTZqea1nLGxudASDfNzvbNvnCbRxZq1C5FuAF7m2/U21JJJ851lPZL4ym96JoONVYg01ZuTKBYi1+1luO+YmI6L4pSRkViBchXQn0JB90pCyPT2F0qd9+XaWMvRd2bGCRcyS0GmI5MoeqgTEIVpobF2S+IcgaKurNy5AcyZm7AnOMIuUnhGbaPOn2hszD0eyV1+s7ka77ADedx0HGc5iSmbsAgDv399jqIsZXOejtUa3wp25tYKzwCslMBhKFJEJHGCR/g7/GSMIxEJBohYfB58BIyvv5aayYj4HORN+PPnGRzzRHduXvih3PwDFCSt3+RavCWAIQiHbEdBrLAkAkwMBWKJBDgCGDAVQ9KgzsFXefQcST3AXM7/ouqU0amn0SM7cS5FzfwFtOG7gSeO2I4DsT9Uemdbza6I4j98jHtZ8x8WuD7x75KpoeX/kJOalHhG35f8GPVwr4jEVTTGhqObncMzG3iTyEh2lhVpP1YqZ2Ht2FlDfVBub24nSdV0aw4prY710P87AFie+1l8BOVwxTrj1ouCzZtba3PHhrxhUr/Qts+0ucpW+GC4av9sV6FIuyoouzEAeJ593GdjQ2k9NkoU2L5QCS3ayrpYDjnbQgXsARobaQYfBU0BOHW72OZ6pNkXyFiO7S/Mi4mRsegXZ2qVD1Rbtke1VIuco42N9d2hgbTJ1qsK8XJu0Y8+b7vJceh6Ns7FtUUllynMRz0H+b+kq47FZ+sFPRqOW9QaWYkEqLb7LqeGo8oMLtFmvUIyUkBPebD8ALzJ2Tjf2XF1zoajVKgXiA4KLfzBkkjyKVLeTfRLq36DbO6YAuC7kDdZrAFeBBAsD4+plnpZtSmKXXUSDUNlVt69q+q8CwGYg67jyE5+htLClOqehlUbmspa/1iyqHVj/UO60zMaaIXJRqVHGbOQQAoNsv1QWbvsBKqCuemtig6qtFrOjymuv8MohbeEVoUEmUPaFPTOhuzQmFQn2qnzh8G0X/AKge+cFsXZ3yiplOiLY1G5LyH8R3DzO4Gen7FxYdAwFgxPVgfZpZQR/DcadxHMyVR4seP/lavZUF9f49foZW069JKhcIpYdk1GICi3AE6X57tw5TldvbVp1LqVVzbRlsArcLNYlu/W06vbHRBMRUNQ1mXTRbAgEksTqd1zu984La2zuoYKagcm57INrA2Buedj6QQSJbDToyknvNy5ZVjPkbSUyMy57EiMwT8eMkIkbGEhIBhI2H5yUyNoyISQrxoOQch6R4cE8k8IGAIaiKdSCWSJBJjoYCqJgY5MAR2MBRFzZlCoWugFhoxJstjvBPhr6S/QqmnU6xbkAWbQ2ZOY7xv77etrZKg4TT2szDn2r3F/Kx8BMpno31OY8WIY3/AKrg+gknls8ipKVWtLDxiyV7rvyvoddQrDVgdGsfHTf6WnI7Yp5azjgTmH9Xa/EmbeyKRCkA3UWK63NjrbvHEHv7pm7ZROus5I7C7rc25xIYkT2CSp1pJZVv3BZqsKWBAXQ1SMx4m9z6WFvORbDrZ3p0lUWUXdjroDdrDdqTbW+/uklWuj08+XsUxZAToW0A048B6yhgbhSb2zasToLAkAHzubRuDKOalQm5Rd97jzfojsMbtan+7sHUgq4G6xFrDnxlRlOHCmkWKFQB2c5bktra6H8Zzy4wZgqag3Bbdc5TYKOAvbvOm6bH/KurItOzU0ypUPO9lOX+UkX8Yu60cX+tVjaMlh5tp3eIOIsBmfA6b7rSW/mEfTzmFTwdWu7MtPKCdSRlRFGgubAbhw9J2G06z5QUcC28Fsl/6rH0mPVqVn0aqi95dqrDvUAWvDGR0bPtTjdqy73J4+mWc7iaeV2UG+Ulb2te2m6SbPwT16gpoNTx4AcWPcJqf8dhVHaeq3NgURfIEE+siwuKGGqB6FXMjWDA2DC31gN++9xv13Sm9fQ9OO1qpFqll25OzZrrhwzjAUDZQSa9Qb8o0bX6zaDuBC/WmntfawoLUKC2XJQpDUAbyd2umU7uQgbDrURWqOl71iDwKgi5YKwPEm85/pBiA1NLG+d2qeIyix/7yay7HlwSrV4ws7cb8Xa7v4W6IR6U1cuUi/8AXUyea319ZhYiu1Ri7G5O8+4ADgALDygmEqyqSWh7VOhTptuEbXI2gw2MjMYdjGQmSGAYxCZHeCYUcQkbXFaKNFANYOGJGDDEw0QhDWCDCvAVRIDGgwoCiJ6GKdFZVOjizD3XHI2JHgTIohFAFJJ35nVdEtV+8PQq3/uZl9I2viGH1Qq+6/8AedF0PoWpBjoMrMT3FyPwpzlbHEVmIIBdmYZr7r6DQEk2/CSXxNnl7Ml/tVanBX8/6NPFU/2FCu4Zb/eIPvmXhMOXGt8oOg5tyHLTeeAnT4eiAiYc6oQVYnQsXPtKp1sGI175W2ts/wCTYYDeSyqx/hNy1vEj32mUuBOltOtOGspOz7nxKNPBLUU07gMDmW27dqPj3ybFA0WphRplItzsbkeJvfyktd8tB2X6NRSbfVbQGE5GJoEA9tRmUjiV4jkeB8YueOhxxc3Fb7e7dro3xfjfxKe3HNREqKTZbg9xa35W85XwuFNQC1e19wKm/hfNqYGBxTZWzqWpnsuwG640Yj+8gw27X2Sct+Ae1wfAj40jpNKx6CpVYUXBWvHTR37s8S7U2TkNzVpseT5vfYkwmIQDrKVPKdMwVWS/eygMss0UNVClyrruPPxHHkZSwNc3sRoxyOvA8N3n63i3b1ORbTUnDfm7pa2w13q2A9cOTVpeweyynXI9iFN+I10PiJlFiQASSALC/AXJsPMmaVCqFZqTdoaoRxKg6W/iGkp4rDBNzXHAEEN5j+8dM9LZalpOE/i5/MuDKoEJ46xGOd5FGMMyNjCKyNpGYcYxkc8iIxzHAjXmJoa8UeKYwoQMC8cTBRIIQgiPeAqiQGFeRoYUBRMINHU30GpO4cbzW6LUkNUu6hwi3VDuLk2F+4anyndYOvRxZXrKaFqbB0ZSD7JG5h32uJOU7M49o25UZ7u7cn2ds1aeHyPbLlCNc2BVVynXkTmP9U5DpbszDIqVMOy2LZGVWzAaEg7zbdIunG1mq1zSB+bpHLlG4uPaJHG27usec52CEXrcnsWyzjaq5a5t15nabB2CKR62pWpm9tzX0BDbzYkkhfIHffTRr1FxBeg4IRxZDaxBGoOvfqPDvnB09oVVGVajAcADu/lO9fKdD0QDPa5PZqFixO5RldiSe8k/1QSi9Tn2zZqsb1pSu1YpoWpDEYep7SU3F+Ytdfflt3HujYDZrmmtWi5FUDMaelmFz7Hfbgd94e01+WYyoaX7sEA1OAVQFzd5JBsOOk1qNqboV0C5bDkoAAF+PZ48Zm7DbRW9jFW1lZtcNMp9TF2LdEzji2nIgCxuORuR5Tcwmy6NSnUCiyuQSn1GA+j+ImpjUp1lqUKbZKqE2WwFn1YXG4q2/vueI05nYu0zmGmV/q6gOOOW/G4OndpxAV3eTmqOrUc6sMaXXk/7/ggxCVcK69YLqNFqgbxyYeHn4yvjKirWLA9ioFqAjUA68t+ob1ndUxTrodAynRlOvkZyG3ujjUbvTu1LeRvKfmvf684YtPUrs1SjWk1PDkrPk/RmbtemOsLggq/aFiDY8Qbd/wCMpWhPLmydmPXYhNAPaY7hfcO8yuiPZVqVPtPC4lMiCTN3aGxqdEfOVSL8cugve2guTuPpMG0yaegKVeFVXhp0YJgNJGkLGMPJgkwGMImAYSEhrwTHgwk2KKK8UwtwmEQMeCJgpkl4owMSzD34EiiFBhiAsi1s9ajMadLUuMp/lvc6ncNNTyJ5zsOiOzGosxaoh9mwRs3Bgb6C29fScXh8QyXyGxIsTYE2uDbXwE3+j+Jcq1S92psCRxKMNfHcfgSVS9jg/wAh7T2btbdxfmYOLfNUdvrOx9WJkYlzaWDNNibXRiSjcCCbgX4EbiO6VAY60wejSkpRTjoNabGy8LVqplaoyUBckXsDY3Om42P0m0HulfYeBFeqEPsgF2tvKrwHiSB5y9tKo1ar8nUhUX2yPZ7O/QfRX2VXn4xW+BCvV7W5Hhlt8F6lqhiVc9TQXJQTWo+oLX0sp33axGY62vYKBY6uFo9Y6qPpHXw3n3Shh0AC06am3AbySd7NzJt7uQnU7JwYpC51c7zyHISMmfP7RVU5dnT8vvZj7ZdF2krZ1UdQpcsQouKhIuTxsFPlM/aIoV8JU6ntHCsrCpa2c1GJqFRvCkkkDuE3tsYfBAtWrU0Z7XOYk7hYZlva27h3CcnhOk7UuuK0lLVWDXbcqoOwAg3keMeOdD0NmvUSlTTvHd5JYfo36E+H2jWwtQJiAVbKDn33VtR1gHtDeCRqCDv3zs8FikqqCLa94Kn+Vtx8N/MTLxZwxGHq42rTNSnTOdDZi7Mq3ug32N9LbzMtdt4BKnzeHqIt9XRig8TTDWYdx9IrW9wJVKCrLehFp8bLH0vb8FvHdDEZi1NygO9coYD+XUWHdNbZ2yloUxTTxJO9mPE/HCWE2pRsLs2ouCRe4O4groR4QG2pSY5VJF7jORZQbaXvFbbwzjqbRVnHcm8I5zanR3EVjq6AA3F8xLHdc2FlG+wF7XO+cjiaDU3am4symxH5dxH4zq9ttWwxDVaasrGy1EqONbXAbNfW1/TfOb2tjuuKORZwMrcQbHs2J1OhO+Whc9jYXVSSaW5wsUHMitJHMjMqd8mAYBhmC0JGQAiMTQCYSTYrRo9ooRLh5ogYF494AxYTtHpyEtcyZZmNB3kSgwgYAhAxToTDtLmy8c1F8w3HRhzEpAw6FVVdMwBVmyG/JrgH1tFauJXlGNKTmro6OjXbU0XBU71LAMO45uy3nY84XX1ri9Id5y0F053lc7DBN6blT36+8EGNidjYhEZxUzZRewLZrcbfjIrdfE8uMaEn2ZLPO6f4aRrYJlXGsVtZ6OYW3aMq6fdmNhDlr1wd/b//AFWR9Hah6+5JJytck35f4jh71qzjiSo8SwP/AKmG1rruLVI+zU4t37Cz+DqtgIApfiTYdwHx7pm7W22y6sW1vlpg5RYG13PiCOZsd0vUaoo0bt9FSx/EzN6T4TMorJvXfbit7g+R18zJxs5ZPP2SEJVYqpo/MpNhHqkGvUyDf1aC5Hjc2v3ksZ0T9GMP1LIg7ZF1qsbtcajXgDxA5zBSoWUVLaN6BhvHxwmns3a5TstqvDmPzEZuQ1Taq0Zbt7br0WEcg1EqxVhYqbEciOEK07XaezKWKGdWAf6w1B5Bx8GcvtDZNSiyqxVmc2VVJJPDdbTUgSsZpntbPttOsuUuRb2RSxJpk0Xsga2VrEXsCSFZSOO+TPiMTRN6nzqkaqDoCNxFh2Tv4W19OkweA6mktPiB2jzY6n3zP2k4RWdtygsfAC8i550PJq7cnOXZTj0zbqY21tsCphlp7j1ubKTcgKrDyBzDzvMHNIqVUsAx3t2j4trCYzoUbYPZ2aMY0lu6PPiMTIzCgXjDtjEwTCMAmEjJgkQY5kZMJGTHjwc0UItx7xFoIjmYF8DUhLAMiEMGZj08IkBjgyMGEGil0yQSttH2PMf3k4kG0fZ8/wA40PiRDbn/AM0+h1/RraPXUgSe0vZfxG4+Y19Z0lGoALkgDmd3KeUbH2k2HqBxqNzLzX8xvE7zE4VcZTQpUGXfqMym+mq/WHC9xvuDw561Hcn3M+ap1Lx7yDbOz3wrNVpD5txY6fuyfwF93pyjbJw6BVYHNx/q7+8TpBjKNBadKo/tZaahruzXIQZhYk3JAJOmuspY/okwJqYRrX30mPZPcp/sfUSd7r9yemq6rQ9nN2ljPPlcydoV2rHqafs3+cbgAOF+Px3zQxeKVaTHhlsO+4sB75jbQr16IyVaTUuF7WFrfRO70JlTGY0PTRQd3tDwFhMoPC4Fo7NOUoRt2VxWerbXO2DU6NP81UU6i97HUXK/4mZR2mp9oZT3aj0JuPUxbN2kKKsMtyTffYbgJpYLEYqvpRogA/TPsjzNgffGay3YvVoe8nKcFZ2y5WsVl2iEGZX17rg+/hOn6PbJcE4zFmzZboGsMiAau1/Z09NSdTpPsno7RwwbE4lw7IDUZiOwgUXLAbyQBv7tAJoYg08fQdVaolntewDLUSzqSuoYaqbHzsRoMcNOZ59WrTppwo8dW/JaY8yTELPPv/IO0gqjDqe01mfuQHQeZHoO+dPtXHrs/CjrX6ypuRd2ZvqqCSQi6akk23kk6+R4vEvVdqlQ3Zjcnv7uQ4AchLbNRvLeeiPNqzsrGthv3afyiOTAwx7C+Ahgx3qz6+i/dR6LyGMYmJmgmYLYiZGYUEmEk2AYBhmAYSMmNeKNaNCTuEDCBkIaGDMKmSAw5EGhZoC0ZBwlkYkgMBVMkAkG0R2PP85YUyttE9nz/OGHxIjtj/559DOmnsLbb4ZrjtIT2k594PBvjwzIp1SipKzPkk2ndHrGzKuFxmWqli6MrHQCoCpuFfja+vK4Fpf23jMXTZGwyB1AIZbXzvU+bpjTVVRiGY8vO3jmGxD02D02KsNzKbH/AF3Tsti/+RKtOy4imKo+utkfzHssfDLOKWzSi7xyuTOhVU1nB6VtnaiUKamorOWuMqZNcql3YmoyqqhVJuze+ZePwmFNPrmpU8uTrM2RT2bZr6b9OUqU+mGzMUoWs2WxzAVUZcpsRcOLgGxIuG3E85Yxu1Nn1afVfKsOU7PZFamuiEED2gbaDTlpOfca1TLRqNfCzLrCitPrqdMFcvWDKoDEWzaA217jaadLEOaLNRsXyE0w3slit0v3XtMl9oYGkpRMRRy3Y5RVV7ZiSQLEm1ydJm4bpVg8MuWkhOt8tNAovzJa3rrMqcm8JmlUv8TO36NPWKv12crcZDVWmtQgqM4ZafZsGuBoD46E5u2duYLZdPq6SKatrCkls1rkr1r71UXNgbm24WnC7X6fYqqMtK1BP4DeoR/ORp/SAe+coTcknUk3J4knUkniZ1Q2Zt3n4IhKquBc2vtSriahq1mux3AaKo4Ko4Af7uZTiinWlbCIGvhj2F8BDaRYY9hfAQ7zjerPtKL91HovIUYxZoDNMFyEzRpGp1hkxiClfI0Fo5MHNCI2NaKK8UwlyC8INIQYQMYkpEwMIGRgwgYCsZEwMK8hUyQGLYspEqNIceez5/nCBgY32fOGHxIjtcvcT6FGKFRpM7BUVmY7lUFmNt9gNYzoQbEEEbwQQfQzqPlxps9GtiLihiS9VqYw+HqYk5aYqFlpWzKAXWxOYWN5jTpug+16eG+WM9bqnqYOtRotlqseucqUsaatltl3m1tJgAY/ojUVsOtBjV+UUTiMroKD0aa+02IBdlRQNc2ax9Lx4HofiqzUxS6pxVz9U61Bkdqeropto4GuUgEi5FwDOw2XjqWIw9TFWPW1sHVwGPKKz1EqsAKGLemgzOjhbOVB1sOBnOUNuJhsHQw1GsGqjGjGvWVaoSllRaSqpZAzkgXNlItca3mMYmC2JWq9UKYBatVajTS5V2dLZjZgLKMwu3DUbwQFs3Ytauld0CgYdDUrByVZVFwdCLkggi2+86vbXSTCrj8TjsPUz2yLhEpq9BlzkPXqA1KBVTmNa4Iu3XuZaxe2tnGptN6WJVBj8MAqGlirJiGuaqkrR1XN2swGuYzGPOYpPjaVNWC06oqjKLuFdVLHUhBUAaw0F2AuQdLWkEwRRRRTGNKgeyvgIWaR0T2R4RxOR6s+vpP3cei8giZE7QiZC5mSFqSwGhiJg3ivCJeyCvAJigmERyCjQbx5hN4riEDIwYUYgmS3hCRAwwYCqkTLCBkYMIGAqpEiwcYez5x1MixJ085o6ontUvcy6HTqeq2GKlAlXrY00sQ6mzZEpM1OkxGoTc1uJPfJujQ+VYfHPiurZqWCXqa9ZOsKBatRA+bKzG3aW4B9gcpymB2pWoq6U3slSwqU2VHpvlNxmp1AVJB3G1xLJ6R4oioOu0q0xRqDq6VmpLfLTtksqi50W06T5s6bbGwab/8AFU6S0z1uHarXqUaeU1FpnM7jsKxbIrAXA7RGms1sH0YoJtoU2oI2FxGHfE0adRAwUGmWyWYdlkcEW4DLOArbexL0xSaoDTWn1Kr1dIWpEqxQEJcC6qd99JNhOlGMpCktOvlFFWSj83RJprU9sKShNm43mMX+gWGSrTx71aVNymz8RWQvTRgtamqkMlxYEZtw01Fxuljobg6bYPaNWolC9JMO1KrXpdYiM1Vke1qbsQQALAHXlvmPR6TYtAQtUKDTaiVFHDhOqc3dMgp5bMbX01sL7hEvSbFgMoqjK6ojL1OHyFKZLIuQ08oALMbAbyTvmMdDsOrgR8o+W0KRo1cQmHWvTTJ1KslcfKMOSCQhaiGy3IAJtuIOltTozTwlLFO6Ua1XCYbDhLU06t2xFeohxLoBZyEVSA1wDe9984PGbXr1QwqOGDsjN2KY7VNerTLlUZQFuAFsLE6ax8NtnEU2DJVYEUuo1ysDQ1+aZWBVk19lgRu5CYx3HRLYgetQbE0MIUrYLEVktTBDZCpWpUp5LIyliOyNQN3Oj0Uw9CvXxOdMJUSns6rUFRMP+z9dTWm4qCmyXDJ1uVgFF7C66i/PUulGMVldK+UpTNJLU6IVKTG7IiZMqqeNhAp9I8UpJWqBek1AgUqAXqWOZ6YQJlAY6mwudLnQTGOsxGE2fS2jhhiKaLhjgqVVqqU7Uaj1VITEvRGiIXZVKbrhb6EzF6abDbCjD3fD1kqrUalicOFUVkBT94qiwZSbaXFmHEGZidIMSEWn1t1SmaKhqdJiKLamkWZCTT/hJIlTF46pVCB2uKa5KagBURSSxCqoAFySSbXPGYxLS9keEK8CnuHhEZyvU+qpy93Hoh2MjEdjBvCK3djkxgY0EmYVyJLwSY14BMJNsK8Ua8UItyC8cGR3jgwkEyUGEsiBhgwFYsmBhAyIGEDAUUiYSXDGnf5xSw5Aka89CO+Vs0V4B7p4eTSvhPsW+836or4T7FvvN+qZ4aPeDPN+IVCl8kftXoX74T7Fvvt+qPfCfYt95v1TPvHzTZ5vxD7Ol8kftXoX/wBk+xb7zfqi/ZPsW++36pRzRgZs834h9nS+SP2r0L/7J9i332/VF+y/Yt99v1SjeLNNnm/E3s6XyR+1F79k+xb7zfqivhPsW++36pQzRiZs834m9nS+SP2r0L98J9i33m/VFmwn2Lfeb9Uz80RM2eb8Rdyl8kftRJVZbnKLLwG+wgZoBMEtCHeCJgkxrxrwk2xyYxMa8EmYRyCETGBeJjCI2PeKR3imsLvARxFFGJoIQxFFAUiEIQiigKIcx4ooB0OI4jxQDoUUeKYYUcRopgjmMYooDDGIxRQmGiiimFYxgGKKERjRoophGMYJiihEYMIxRQisCKKKYU//2Q==">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <!-- header -->
+     <header>
+        <input type="checkbox" name="" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+        
+        <a href="#" class="logo">RCB<span>.</span></a>
+        <nav class="navbar">
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Products">Products</a>
+            <a href="#Review">Review</a>
+             <a href="#Contact">Contact</a>
+        </nav>
+
+        <div class="icons">
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+            <a href="#" class="fas fa-user"></a>
+        </div>
+     </header>
+
+     <!-- home section -->
+    <section class="home" id="Home">
+        <div class="content">
+            <h3>RCB</h3>
+            <span>T-Shirts & Cricket Kit</span>
+            <p>RCB t-shirts are not just garments, but expressions of fandom. Fabricata sunt cum moisture-wicking cotton blend that adapts to playing or spectating conditions. Cricket kit theory involves ergonomics and durability</p>
+            <a href="#" class="btn" id="btnbutton">shop now</a>
+        </div>
+</section>
+
+
+      <!-- about section -->
+    <section class="about" id="About">
+    <h1 class="heading"><span>about</span> us</h1>
+    <div class="row">
+      <div class="video-container">
+        <video src="/14365644_3840_2160_60fps.mp4" autoplay muted loop playsinline></video>
+        <!-- <h3>RCB</h3> -->
+      </div>
+
+      <div class="content">
+        <h3>Why Choose Us?</h3>
+        <p>We bring premium performance wear designed with both form and function in mind. Whether you're pushing limits or relaxing in style, our products are made to move with you.</p>
+        <p>From cutting-edge fabrics to modern silhouettes, everything we offer is crafted for durability, comfort, and timeless appeal.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Icons Section -->
+  <section class="icons-container">
+    <div class="icons">
+      <img src="fast-delivery_2203145.png "style="width: 100px; height: 100px"; alt="Free Delivery"  />
+      <div class="info">
+        <h3>Free Delivery</h3>
+        <span>On all orders</span>
+      </div>
+    </div>
+
+    <div class="icons">
+      <img src="money-bag.png" style="width: 100px; height: 100px" alt="Moneyback Guarantee" />
+      <div class="info">
+        <h3>10 Days Returns</h3>
+        <span>Money-back guarantee</span>
+      </div>
+    </div>
+
+    <div class="icons">
+      <img src="gift-card.png" style="width: 100px; height: 100px" alt="Offers & Gifts" />
+      <div class="info">
+        <h3>Offers & Gifts</h3>
+        <span>On every order</span>
+      </div>
+    </div>
+
+    <div class="icons">
+      <img src="payment-protection.png" style="width: 100px; height: 100px" alt="Secure Payment" />
+      <div class="info">
+        <h3>Secure Payment</h3>
+        <span>Protected by PayPal</span>
+      </div>
+    </div>
+  </section>
+
+         <!-- productSection -->
+          <section class="products" id="Products">
+
+            <h1 class="heading">latest <span>products</span></h1>
+
+            <div class="box-container">
+
+                <div class="box">
+
+            <span class="discount">-21%</span>
+
+            <div class="image">
+                <img src="https://www.thesportsstory.com/product-images/WhatsApp+Image+2023-06-29+at+6.58.20+PM.jpeg/321753000011218666" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+             </div>
+             <div class="content">
+                <h3>English willow Bat</h3>
+                <div class="price">₹4500  <span>₹8000</span></div>
+            </div>
+            </div>
+          
+
+          
+
+
+             <div class="box">
+            <span class="discount">-15%</span>
+            <div class="image">
+                <img src="https://images.puma.net/images/781675/01/mod01/fnd/IND/w/800/h/800/" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>Rcb T-shirt </h3>
+                <div class="price">₹1500  <span>₹4999</span></div>
+            </div>
+
+                </div>
+
+            
+
+          <div class="box">
+            <span class="discount">-11%</span>
+            <div class="image">
+                <img src="https://crowncricketer.com/wp-content/uploads/2024/08/mrf-champ-kit.jpg" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>Cricket-Kit</h3>
+                <div class="price">₹30000  <span>₹50000</span></div>
+            </div>
+
+                </div>
+
+          
+
+
+             <div class="box">
+            <span class="discount">-15%</span>
+            <div class="image">
+                <img src="https://5.imimg.com/data5/ANDROID/Default/2020/11/DU/XX/KA/90283131/product-jpeg-500x500.jpg" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>MRF new Edison</h3>
+                <div class="price">₹9999  <span>₹23999</span></div>
+            </div>
+
+                </div>
+
+        
+
+
+             <div class="box">
+            <span class="discount">-12%</span>
+            <div class="image">
+                <img src="https://www.shopcapsul.com/cdn/shop/files/rcbgreen3_1600x.jpg?v=1743854845" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>Puma Rcb T-shirt </h3>
+                <div class="price">₹2499  <span>₹5000</span></div>
+            </div>
+
+                </div>
+
+           
+
+             <div class="box">
+            <span class="discount">-10%</span>
+            <div class="image">
+                <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/634696/01/mod03/fnd/IND/fmt/png/PUMA-x-RCB-Men's-Retro-Striper-T-Shirt" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>Puma Rcb T-shirt</h3>
+                <div class="price">₹1999 <span>₹5009</span></div>
+            </div>
+
+                </div>
+
+          
+
+             <div class="box">
+            <span class="discount">-14%</span>
+            <div class="image">
+                <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/607346/02/mod01/fnd/IND/fmt/png/PUMA-x-RCB-2025-Men's-Official-Match-Jersey" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>Puma x RCB 2025 Mensshirt</h3>
+                <div class="price">₹2999  <span>₹6009</span></div>
+            </div>
+
+                </div>
+
+            
+
+             <div class="box">
+            <span class="discount">-13%</span>
+            <div class="image">
+                <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/28472540/2024/3/23/afcd3da6-6ff3-4f77-857c-146c0d4d5e571711214208864PUMAxRCBMensGraphicTee1.jpg" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>Rcb Retro polo</h3>
+                <div class="price">₹999 <span>₹3999</span></div>
+            </div>
+
+                </div>
+
+           
+
+             <!-- <div class="box">
+            <span class="discount">-15%</span>
+            <div class="image">
+                <img src="https://www.turtlewings.co.in/cdn/shop/files/rcb-06-copyPortrait-01.jpg?v=1749041582" style="width: 250px; height:250px;" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-share"></a>
+
+                </div>
+
+            </div>
+            <div class="content">
+                <h3>2025 Champions Frame</h3>
+                <div class="price">₹9999  <span>₹19999</span></div>
+            </div>
+
+                </div> -->
+
+           
+             </div>
+             
+
+          </section>
+
+          <!-- Reveiw Section -->
+           <section class="reveiw" id="Review">
+
+            <h1 class="heading">Customer's  <span>Reveiw</span></h1>
+
+             <div class="box-container">
+
+                <div class="box">
+              
+                    <div class="stars">
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                    </div>
+                    <p>I bought a complete cricket kit with a jersey and training t-shirt, and I’m really impressed.Everything about the kit feels intentional and elevated. The jersey is breathable and stylish, and the t-shirt is perfect for practice. The kit has all essentials, built with great quality and comfort. The bat is light yet powerful, and the gear fits well. The jersey is breathable and stylish, and the t-shirt is perfect for practice.</p>
+                    <div class="user">
+                        <img src="https://i.cdn.newsbytesapp.com/sports/players/profile/sachin-tendulkar-1.jpg" style="width: 80px;height: 80px;" alt="">
+                        <div class="user-info">
+                            <h3>Sachin</h3>
+                            <span>Happy customer</span>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+
+                </div>
+
+                <div class="box">
+              
+                    <div class="stars">
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                       
+                    </div>
+                    <p> The bat has a solid grip and excellent balance, perfect for both defensive and attacking shots."I'm usually skeptical about buying premium branded activewear, but the Theory performance T-shirt changed my mind. The fabric is incredibly soft, lightweight, and breathable—ideal for both casual wear and light training.I bought a complete cricket kit with a jersey and training t-shirt, and I’m really impressed.</p>
+                    <div class="user">
+                        <img src="https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_50/lsci/db/PICTURES/CMS/386800/386859.jpg" style="width: 80px;height: 80px;" alt="">
+                        <div class="user-info">
+                            <h3>Kumar Sangakara</h3>
+                            <span>Happy customer</span>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+
+                </div>
+
+                <div class="box">
+              
+                    <div class="stars">
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                        <li class="fas fa-star"></li>
+                    </div>
+                    <p>  The jersey is breathable and stylish, and the t-shirt is perfect for practice. I'm usually skeptical about buying premium branded activewear, but the Theory performance T-shirt changed my mind.Great value for money. The bat has a solid grip and excellent balance.he quality is on another level—lightweight, breathable, and surprisingly durable. The T-shirt fits just right , and holds up incredibly well after multiple washes.  </p>
+                    <div class="user">
+                        <img src="https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/69700/69767.jpg" style="width: 80px;height: 80px;" alt="">
+                        <div class="user-info">
+                            <h3>Ricky ponting</h3>
+                            <span>Happy customer</span>
+                        </div>
+                    </div>
+                    <span class="fas fa-quote-right"></span>
+
+                </div>
+
+             </div>
+
+
+
+           </section>
+
+           <!--contact section  -->
+           <section class="contact " id="Contact">
+         
+            <h1 class="heading"> <span>contact</span>us</h1>
+            
+            <div class="row">
+                <form action="">
+                    <input type="text" placeholder="name" class="box"> 
+                    <input type="email" placeholder="email" class="box">
+                    <input type="number" placeholder="number" class="box">
+                    <textarea name="" class="box" placeholder="message" id="" cols="30" rows="10"></textarea>
+
+                    <input type="submit" value="send message" class="btn">
+                </form>
+            
+                <div class="image">
+                    <img src="https://www.royalchallengers.com/PRRCB01/public/styles/1061x767_landscape/public/2025-06/_AIL8656.jpg?itok=vcdm3E9V "  alt="">
+
+
+                </div>
+          
+
+            </div>
+
+           </section>
+
+
+           <!-- footer Section -->
+            <section class="footer">
+
+                <div class="box-container">
+<div class="boxhead">
+                    <div class="box" id="gold">
+                        <h3>Quick Links</h3>
+                        <a href="#">Home</a>
+                        <a href="#">About</a>
+                        <a href="#">Products</a>
+                        <a href="#">Reveiw</a>
+                        <a href="#">Contact</a>
+                       
+                        
+                    </div>
+
+
+                     <div class="box" id="gold">
+                        <h3>Extra Links</h3>
+                        <a href="#">my account</a>
+                        <a href="#">my order</a>
+                        <a href="#">my favorite</a>
+                        
+                        
+                    </div>
+
+                     <div class="box" id="gold">
+                        <h3>locations</h3>
+                        <a href="#">India</a>
+                        <a href="#">USA</a>
+                        <a href="#">UAE</a>
+                        <a href="#">australia</a>
+                        
+                       
+                        
+                    </div>
+                        <div class="box" id="gold">
+                        <h3>contact info</h3>
+                        <a href="#">+91 4234 5679</a>
+                        <a href="#">virat18@gmail.com</a>
+                        <a href="#">Mumbai,india-400108</a>
+                        <!-- <br> -->
+                        <img src="https://huasaicats.com/img/paypal-credit-card-logo.gif" alt="">
+                        
+                       
+                        
+                    </div>
+                    </div>
+
+                    
+
+                </div>
+                <div class="credit">  <span>Royal Challengers Bangalore</span>| 2025 &COPY;  all rights reserved</div>
+
+            </section>
+    
+</body>
+</html>
